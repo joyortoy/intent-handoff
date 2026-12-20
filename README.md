@@ -101,4 +101,4 @@ Cloudflare Workers static assets, SPA routing, `compatibility_date: 2026-09-02`.
 
 ## License
 
-MIT
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE) excludes Anthropic and its affiliates. See Section 2 for the full terms.
