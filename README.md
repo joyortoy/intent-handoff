@@ -101,4 +101,4 @@ Cloudflare Workers static assets, SPA routing, `compatibility_date: 2026-09-02`.
 
 ## License
 
-MIT
+All rights reserved. See the [copyright notice](LICENSE) for prior grants and exceptions.
